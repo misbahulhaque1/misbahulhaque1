@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="176" viewBox="0 0 720 176" role="img" aria-labelledby="title description">
+<title id="title">GitHub milestones for Misbah Ul Haque</title>
+<desc id="description">13 public repositories, 1 public pull request, joined GitHub July 2025.</desc>
+<defs>
+  <path id="cup" d="M21 9h22v11a11 11 0 0 1-22 0V9Zm0 5h-8v4a8 8 0 0 0 8 8m22-12h8v4a8 8 0 0 1-8 8M32 31v9m-9 5h18m-15-5h12" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</defs>
+<g transform="translate(1 1)">
+  <rect width="230" height="174" rx="13" fill="#111A29" stroke="#36465F"/>
+  <circle cx="115" cy="47" r="31" fill="#63D5FF" opacity=".10"/>
+  <use href="#cup" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#cup" x="83" y="20" stroke="#63D5FF"/>
+  <text x="115" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#F1F5FB">13</text>
+  <text x="115" y="129" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#63D5FF">PUBLIC REPOSITORIES</text>
+  <text x="115" y="150" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" fill="#C1CAD8">Code published on GitHub</text>
+</g>
+<g transform="translate(245 1)">
+  <rect width="230" height="174" rx="13" fill="#111A29" stroke="#36465F"/>
+  <circle cx="115" cy="47" r="31" fill="#C5ABFF" opacity=".10"/>
+  <use href="#cup" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#cup" x="83" y="20" stroke="#C5ABFF"/>
+  <text x="115" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#F1F5FB">1</text>
+  <text x="115" y="129" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#C5ABFF">PUBLIC PULL REQUESTS</text>
+  <text x="115" y="150" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" fill="#C1CAD8">Pull requests opened</text>
+</g>
+<g transform="translate(489 1)">
+  <rect width="230" height="174" rx="13" fill="#111A29" stroke="#36465F"/>
+  <circle cx="115" cy="47" r="31" fill="#7AE6BC" opacity=".10"/>
+  <use href="#cup" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#cup" x="83" y="20" stroke="#7AE6BC"/>
+  <text x="115" y="105" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="29" font-weight="700" fill="#F1F5FB">2025</text>
+  <text x="115" y="129" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#7AE6BC">GITHUB MEMBER SINCE</text>
+  <text x="115" y="150" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="11" fill="#C1CAD8">Joined July 2025</text>
+</g>
+</svg>
